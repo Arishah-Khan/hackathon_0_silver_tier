@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": "python",
+      "args": ["mcp-servers/email_mcp.py"],
+      "env": {
+        "VAULT_PATH": "."
+      }
+    },
+    "linkedin": {
+      "command": "python",
+      "args": ["mcp-servers/linkedin_mcp.py"],
+      "env": {
+        "VAULT_PATH": "."
+      }
+    },
+    "whatsapp": {
+      "command": "python",
+      "args": ["mcp-servers/whatsapp_mcp.py"],
+      "env": {
+        "VAULT_PATH": "."
+      }
+    }
+  }
+}

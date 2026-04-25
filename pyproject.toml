@@ -1,0 +1,20 @@
+[project]
+name = "ai-employee-vault"
+version = "0.1.0"
+description = "Personal AI Employee - Silver Tier: Functional Assistant using Claude Code + Obsidian"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "watchdog>=4.0.0",
+    "google-api-python-client>=2.100.0",
+    "google-auth-httplib2>=0.1.0",
+    "google-auth-oauthlib>=1.0.0",
+    "playwright>=1.40.0",
+    "schedule>=1.2.0",
+    "fastmcp>=2.0.0",
+    "qrcode>=8.2",
+    "pillow>=12.1.1",
+]
+
+[project.scripts]
+ai-employee = "main:main"
